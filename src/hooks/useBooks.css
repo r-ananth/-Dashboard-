@@ -1,0 +1,142 @@
+/* General Layout */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f8f9fc, #eef2f7);
+  color: #2c3e50;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.app-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Table Styling */
+.book-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.book-table thead {
+  background: linear-gradient(90deg, #6c63ff, #3a9bdc);
+  color: white;
+  font-weight: 600;
+  text-align: left;
+}
+
+.book-table th, 
+.book-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid #ececec;
+}
+
+.book-table tbody tr {
+  transition: background 0.3s ease;
+}
+
+.book-table tbody tr:hover {
+  background: #f9f9ff;
+  transform: scale(1.01);
+}
+
+/* Form Styling */
+.book-form {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.book-form h2 {
+  margin-top: 0;
+  font-size: 1.4rem;
+  color: #3a3a3a;
+}
+
+.book-form input,
+.book-form select,
+.book-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 18px;
+  border: 1px solid #dcdfe6;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.book-form input:focus,
+.book-form select:focus,
+.book-form textarea:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 6px rgba(108, 99, 255, 0.4);
+  outline: none;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #6c63ff, #3a9bdc);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(108, 99, 255, 0.4);
+}
+
+.btn-danger {
+  background: #e74c3c;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #c0392b;
+}
+
+/* Notification */
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 14px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  color: white;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.4s ease, fadeOut 0.4s ease 3s forwards;
+}
+
+.notification.success {
+  background: linear-gradient(90deg, #2ecc71, #27ae60);
+}
+
+.notification.error {
+  background: linear-gradient(90deg, #e74c3c, #c0392b);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; transform: translateY(-20px); }
+}
